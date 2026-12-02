@@ -1,5 +1,7 @@
 # GitShift Redux
 
+![GitShift Redux: switch between GitHub accounts for commits and pushes in Cursor and VS Code](docs/media/cover.png)
+
 <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/VS%20Code-1.90.0+-blue.svg" alt="VS Code Version" /></a>
 <a href="https://cursor.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/optimized%20for-Cursor%20AI-7c3aed.svg" alt="Editor" /></a>
 <a href="LICENSE" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License" /></a>
